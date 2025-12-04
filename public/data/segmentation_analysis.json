@@ -1,0 +1,184 @@
+{
+  "Global": {
+    "By Form": {},
+    "By Purity": {},
+    "By Manufacturing Process": {},
+    "By Application": {
+      "Nuclear / Power Industry": {
+        "Fast Breeder Reactors": {},
+        "Heat Exchange Systems": {},
+        "Solar-Nuclear Hybrid Systems": {}
+      },
+      "Chemical And Petrochemical": {
+        "Organic Synthesis": {},
+        "Inorganic Synthesis": {}
+      },
+      "Pharmaceuticals": {
+        "API Production": {},
+        "Intermediate Chemicals": {}
+      },
+      "Metallurgy / Metal Processing": {
+        "Metal Extraction": {},
+        "Alloying / Deoxidation": {}
+      }
+    },
+    "By Distribution Channel": {},
+    "By Region": {}
+  },
+  "North America": {
+    "By Form": {},
+    "By Purity": {},
+    "By Manufacturing Process": {},
+    "By Application": {
+      "Nuclear / Power Industry": {
+        "Fast Breeder Reactors": {},
+        "Heat Exchange Systems": {},
+        "Solar-Nuclear Hybrid Systems": {}
+      },
+      "Chemical And Petrochemical": {
+        "Organic Synthesis": {},
+        "Inorganic Synthesis": {}
+      },
+      "Pharmaceuticals": {
+        "API Production": {},
+        "Intermediate Chemicals": {}
+      },
+      "Metallurgy / Metal Processing": {
+        "Metal Extraction": {},
+        "Alloying / Deoxidation": {}
+      }
+    },
+    "By Distribution Channel": {},
+    "By Region": {}
+  },
+  "Europe": {
+    "By Form": {},
+    "By Purity": {},
+    "By Manufacturing Process": {},
+    "By Application": {
+      "Nuclear / Power Industry": {
+        "Fast Breeder Reactors": {},
+        "Heat Exchange Systems": {},
+        "Solar-Nuclear Hybrid Systems": {}
+      },
+      "Chemical And Petrochemical": {
+        "Organic Synthesis": {},
+        "Inorganic Synthesis": {}
+      },
+      "Pharmaceuticals": {
+        "API Production": {},
+        "Intermediate Chemicals": {}
+      },
+      "Metallurgy / Metal Processing": {
+        "Metal Extraction": {},
+        "Alloying / Deoxidation": {}
+      }
+    },
+    "By Distribution Channel": {},
+    "By Region": {}
+  },
+  "Asia Pacific": {
+    "By Form": {},
+    "By Purity": {},
+    "By Manufacturing Process": {},
+    "By Application": {
+      "Nuclear / Power Industry": {
+        "Fast Breeder Reactors": {},
+        "Heat Exchange Systems": {},
+        "Solar-Nuclear Hybrid Systems": {}
+      },
+      "Chemical And Petrochemical": {
+        "Organic Synthesis": {},
+        "Inorganic Synthesis": {}
+      },
+      "Pharmaceuticals": {
+        "API Production": {},
+        "Intermediate Chemicals": {}
+      },
+      "Metallurgy / Metal Processing": {
+        "Metal Extraction": {},
+        "Alloying / Deoxidation": {}
+      }
+    },
+    "By Distribution Channel": {},
+    "By Region": {}
+  },
+  "Latin America": {
+    "By Form": {},
+    "By Purity": {},
+    "By Manufacturing Process": {},
+    "By Application": {
+      "Nuclear / Power Industry": {
+        "Fast Breeder Reactors": {},
+        "Heat Exchange Systems": {},
+        "Solar-Nuclear Hybrid Systems": {}
+      },
+      "Chemical And Petrochemical": {
+        "Organic Synthesis": {},
+        "Inorganic Synthesis": {}
+      },
+      "Pharmaceuticals": {
+        "API Production": {},
+        "Intermediate Chemicals": {}
+      },
+      "Metallurgy / Metal Processing": {
+        "Metal Extraction": {},
+        "Alloying / Deoxidation": {}
+      }
+    },
+    "By Distribution Channel": {},
+    "By Region": {}
+  },
+  "Middle East": {
+    "By Form": {},
+    "By Purity": {},
+    "By Manufacturing Process": {},
+    "By Application": {
+      "Nuclear / Power Industry": {
+        "Fast Breeder Reactors": {},
+        "Heat Exchange Systems": {},
+        "Solar-Nuclear Hybrid Systems": {}
+      },
+      "Chemical And Petrochemical": {
+        "Organic Synthesis": {},
+        "Inorganic Synthesis": {}
+      },
+      "Pharmaceuticals": {
+        "API Production": {},
+        "Intermediate Chemicals": {}
+      },
+      "Metallurgy / Metal Processing": {
+        "Metal Extraction": {},
+        "Alloying / Deoxidation": {}
+      }
+    },
+    "By Distribution Channel": {},
+    "By Region": {}
+  },
+  "Africa": {
+    "By Form": {},
+    "By Purity": {},
+    "By Manufacturing Process": {},
+    "By Application": {
+      "Nuclear / Power Industry": {
+        "Fast Breeder Reactors": {},
+        "Heat Exchange Systems": {},
+        "Solar-Nuclear Hybrid Systems": {}
+      },
+      "Chemical And Petrochemical": {
+        "Organic Synthesis": {},
+        "Inorganic Synthesis": {}
+      },
+      "Pharmaceuticals": {
+        "API Production": {},
+        "Intermediate Chemicals": {}
+      },
+      "Metallurgy / Metal Processing": {
+        "Metal Extraction": {},
+        "Alloying / Deoxidation": {}
+      }
+    },
+    "By Distribution Channel": {},
+    "By Region": {}
+  }
+}
